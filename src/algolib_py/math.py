@@ -18,6 +18,7 @@ class ModBinomialCoefficient:
         self.inc_bottom(k - self.k)
 
     def inc_top(self, delta: int = 1):
+        assert self.n + delta >= 0
         if delta == 0:
             return
         if delta == 1:
@@ -47,6 +48,7 @@ class ModBinomialCoefficient:
             self.inc_top(-1)
 
     def inc_bottom(self, delta: int = 1):
+        assert self.k + delta >= 0
         if delta == 0:
             return
         if delta == 1:
