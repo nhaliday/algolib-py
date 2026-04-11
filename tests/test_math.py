@@ -1,4 +1,4 @@
-import algolib_py.combinatorics
+import algolib_py.math
 
 import atcoder.modint
 import hypothesis
@@ -14,7 +14,7 @@ import math
 )
 def test_binomial_coefficient_matches_std(inputs: list[tuple[int, int]]):
     with atcoder.modint.ModContext(998244353):
-        binomial_coefficient = algolib_py.combinatorics.ModBinomialCoefficient(0, 0)
+        binomial_coefficient = algolib_py.math.ModBinomialCoefficient(0, 0)
         for n, k in inputs:
             binomial_coefficient.move_to(n, k)
             assert (
